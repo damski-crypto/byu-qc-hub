@@ -1,9 +1,5 @@
 {
-  "hub_version": "0.3",
-  "updated_apps": [
-    "by.U Quality Hub UI",
-    "Auto-Update Engine"
-  ],
-  "release_notes": "Tampilan baru tema biru modern by.U, penambahan deskripsi modul, dan perbaikan sistem auto-update.",
+  "hub_version": "0.4",
+  "release_notes": "Penambahan pengecekan update otomatis berkala tanpa menutup aplikasi dan penyempurnaan tampilan notifikasi update.",
   "download_url": "https://github.com/damski-crypto/byu-qc-hub/releases/latest/download/by.U.QC.Suite.exe"
 }
