@@ -1,5 +1,5 @@
 {
-  "hub_version": "0.4",
-  "release_notes": "Penambahan pengecekan update otomatis berkala tanpa menutup aplikasi dan penyempurnaan tampilan notifikasi update.",
+  "hub_version": "1.0",
+  "release_notes": "Rilis resmi v1.0 dengan pembaruan Filter Acuan Omnix v3.0, Filter RPA Caring v4.0, dan Filter Acuan tNPS v2.0.",
   "download_url": "https://github.com/damski-crypto/byu-qc-hub/releases/latest/download/by.U.QC.Suite.exe"
 }
