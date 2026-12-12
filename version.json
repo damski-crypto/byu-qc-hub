@@ -1,10 +1,10 @@
 {
-  "hub_version": "1.0.0",
+  "hub_version": "0.1",
   "download_url": "https://github.com/damski-crypto/byu-qc-hub/releases/latest/download/by.U.QC.Suite.exe",
   "updated_apps": [
     "Filter Acuan Omnix by.U v2.0",
     "Filter RPA Caring by.U v3.0",
     "Filter Acuan tNPS by.U"
   ],
-  "release_notes": "Rilis perdana by.U QC Command Center."
+  "release_notes": "Versi awal trial v0.1."
 }
